@@ -1,0 +1,27 @@
+{
+  "targetRoles": ["Software Engineer", "Full Stack Developer", "Backend Engineer"],
+  "targetLocations": ["Remote", "Shanghai", "Beijing"],
+  "maxApplicationsPerDay": 10,
+  "platforms": {
+    "linkedin": {
+      "enabled": false,
+      "credentials": {
+        "email": "your-email@example.com",
+        "password": "your-password"
+      }
+    },
+    "boss": {
+      "enabled": false,
+      "credentials": {
+        "phone": "your-phone-number",
+        "password": "your-password"
+      }
+    }
+  },
+  "resume": {
+    "basePath": "data/resumes/base-resume.md"
+  },
+  "claude": {
+    "minFitScoreToApply": 7
+  }
+}

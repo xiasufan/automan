@@ -1,0 +1,26 @@
+{
+  "name": "automan",
+  "version": "1.0.0",
+  "description": "Automated job search, resume customization, and application submission",
+  "main": "dist/index.js",
+  "bin": { "automan": "dist/index.js" },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "run:pipeline": "ts-node src/index.ts run",
+    "run:scrape": "ts-node src/index.ts scrape",
+    "run:stats": "ts-node src/index.ts stats"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.3",
+    "commander": "^12.1.0",
+    "playwright": "^1.44.0",
+    "winston": "^3.13.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.10",
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}

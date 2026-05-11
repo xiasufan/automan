@@ -1,0 +1,9 @@
+node_modules/
+dist/
+data/automan.db
+data/logs/
+data/applications/
+data/jobs/
+config/config.json
+.env
+*.tmp
